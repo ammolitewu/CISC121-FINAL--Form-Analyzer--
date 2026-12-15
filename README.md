@@ -1,5 +1,6 @@
 # CISC121-FINAL: Form-Analyzer
 DEMO VIDEO: https://drive.google.com/file/d/1ZNbhHIJrWALjm9x-kIzhPxj53W2AUbxp/view?usp=sharing 
+
 Project Description: 
 Form Analyzer is an interactive application that takes in an image of someone doing a squat or RDL and analyzes their form based on their exercise depth goal. It works by using MediaPipe pose landmarks to keep track of the users body, and uses them to calculate the necessary angles for exercise depth, such as at the knees and hip.
 
